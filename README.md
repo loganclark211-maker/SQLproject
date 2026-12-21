@@ -5,8 +5,8 @@ SQL analysis of the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/
 ## How it flows
 
 1. `import_data.py` loads each CSV in `data/` into `ecommerce.db` as its own table.
-2. `sql/02_dashboard.sql` builds a `dashboard_orders` view: one row per delivered order, with item count, sales, freight, delivery time, and a late-delivery flag.
-3. `export_dashboard.py` exports that view to `outputs/dashboard_orders.csv`.
+2. `sql/02_dashboard.sql` defines a `dashboard_orders` view: one row per delivered order, with item count, sales, freight, delivery time, and a late-delivery flag.
+3. `export_dashboard.py` runs `sql/02_dashboard.sql` to (re)create that view, then exports it to `outputs/dashboard_orders.csv`.
 4. `tableau/proj1.twb` reads that CSV and visualizes it.
 
 ## What's in each folder
@@ -19,6 +19,8 @@ SQL analysis of the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/
   - `03_analysis.sql` — empty, reserved for further analysis
 - **`outputs/`** — `dashboard_orders.csv`, the exported view that Tableau reads.
 - **`tableau/`** — `proj1.twb`, the Tableau workbook built on that export. It has three sheets: *Monthly Sales*, *Delivery Time by State*, and *Freight Cost vs Delivery Time*. The workbook also adds one calculated field, `Freight Share of Sales = SUM([Freight Total]) / SUM([Product Sales])`.
+- **`import_data.py`, `export_dashboard.py`** — the two Python scripts that run the pipeline. `requirements.txt` lists the one package they need (pandas).
+- **`.vscode/settings.json`** — a SQLTools connection to `ecommerce.db`, for running the SQL files inside VS Code.
 - **`ecommerce.db`** — the SQLite database, rebuilt from `data/` by `import_data.py`.
 
 ## Getting the data
@@ -27,15 +29,17 @@ The raw data and the SQLite database aren't in this repository: the CSVs total a
 
 ## Running it
 
+From the project folder:
+
 ```bash
-python import_data.py       # rebuild ecommerce.db from data/*.csv
-# run sql/02_dashboard.sql against ecommerce.db to create the dashboard_orders view
-python export_dashboard.py  # export the view to outputs/dashboard_orders.csv
+pip install -r requirements.txt
+python import_data.py       # build ecommerce.db from data/*.csv
+python export_dashboard.py  # create the dashboard_orders view and export it to outputs/dashboard_orders.csv
 ```
 
 Then open `tableau/proj1.twb` in Tableau.
 
-**Note:** `import_data.py` and `export_dashboard.py` expect `data/`, `ecommerce.db`, and `outputs/` right next to them, and `proj1.twb` / `.vscode/settings.json` point at `outputs/dashboard_orders.csv` and `ecommerce.db` directly — keep those in place if you move things around.
+**Note:** all paths are relative to the project folder, so the project runs wherever you clone it. Keep the folder layout as it is: the scripts look for `data/`, `sql/`, `ecommerce.db` and `outputs/` next to themselves, and the workbook looks for `../outputs/dashboard_orders.csv` relative to `tableau/`. Tableau may write absolute paths back into a `.twb` when it saves, so after editing the workbook, check the `<connection class='textscan' …>` line before committing.
 
 ## Results and commentary
 

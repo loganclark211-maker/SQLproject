@@ -2,9 +2,9 @@
     "sqltools.connections": [
         {
             "driver": "SQLite",
-            "database": "C:/Users/Logan C/Downloads/SQLproject/ecommerce.db",
+            "database": "${workspaceFolder}/ecommerce.db",
             "name": "Ecommerce Project"
         }
     ],
-    "sqltools.useNodeRuntime": "C:/Program Files/nodejs/node.exe"
+    "sqltools.useNodeRuntime": true
 }

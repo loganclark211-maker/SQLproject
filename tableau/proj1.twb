@@ -22,10 +22,10 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='dashboard_orders' name='textscan.171b7pq0t2ohgt16q1vuq0rcsro9'>
-            <connection class='textscan' cleaning='yes' compat='no' csvFile='C:/Users/Logan C/Downloads/SQLproject/outputs/dashboard_orders.csv' dataRefreshTime='' directory='C:/Users/Logan C/Downloads/SQLproject/outputs' filename='C:/Users/LOGANC~1/AppData/Local/Temp/TableauTemp/1ue03yq18rxu1y1azt1ru0now3f7/dashboard_orders.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+            <connection class='textscan' cleaning='yes' compat='no' csvFile='../outputs/dashboard_orders.csv' dataRefreshTime='' directory='../outputs' filename='dashboard_orders.csv' interpretationMode='8' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
-        <relation connection='textscan.171b7pq0t2ohgt16q1vuq0rcsro9' name='dashboard_orders.csv' table='[C:\Users\Logan C\Downloads\SQLproject\outputs\dashboard_orders#csv]' type='table'>
+        <relation connection='textscan.171b7pq0t2ohgt16q1vuq0rcsro9' name='dashboard_orders.csv' table='[dashboard_orders#csv]' type='table'>
           <columns character-set='UTF-8' gridOrigin='A1:J10001:no:A1:J10001:1' header='yes' locale='en_US' separator=','>
             <column datatype='string' name='order_id' ordinal='0' />
             <column datatype='string' name='customer_unique_id' ordinal='1' />
@@ -214,7 +214,7 @@
         <objects>
           <object caption='dashboard_orders.csv' id='dashboard_orders.csv_68D538162EE04A6B8E5DFDC09CC322C1'>
             <properties context=''>
-              <relation connection='textscan.171b7pq0t2ohgt16q1vuq0rcsro9' name='dashboard_orders.csv' table='[C:\Users\Logan C\Downloads\SQLproject\outputs\dashboard_orders#csv]' type='table'>
+              <relation connection='textscan.171b7pq0t2ohgt16q1vuq0rcsro9' name='dashboard_orders.csv' table='[dashboard_orders#csv]' type='table'>
                 <columns character-set='UTF-8' gridOrigin='A1:J10001:no:A1:J10001:1' header='yes' locale='en_US' separator=','>
                   <column datatype='string' name='order_id' ordinal='0' />
                   <column datatype='string' name='customer_unique_id' ordinal='1' />
