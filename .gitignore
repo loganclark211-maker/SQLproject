@@ -1,0 +1,10 @@
+# Large or third-party data: download from Kaggle and rebuild locally (see README)
+ecommerce.db
+data/*.csv
+
+# Tableau autosave/recovery files
+*.twbr
+~*
+
+# Python cache
+__pycache__/

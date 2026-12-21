@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "driver": "SQLite",
+            "database": "C:/Users/Logan C/Downloads/SQLproject/ecommerce.db",
+            "name": "Ecommerce Project"
+        }
+    ],
+    "sqltools.useNodeRuntime": "C:/Program Files/nodejs/node.exe"
+}
