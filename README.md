@@ -49,7 +49,7 @@ The analysis covers 96,478 delivered orders placed between September 2016 and Au
 
 Monthly sales rose from about R$110K in January 2017 to roughly R$950K a month by spring 2018. The average order value stayed between about R$125 and R$150 for the whole period. So the growth was almost entirely on the *extensive margin*: more customers placing orders. Customers did not spend more per order. Only about 3% of customers ordered more than once, which points the same way: the marketplace grew by reaching new buyers.
 
-The tallest bar is November 2017 (R$988K, 7,289 orders), the Black Friday month. Delivery performance worsened right after it. The late-delivery rate went from about 4% in October to 12% in November, and peaked at 14–19% in February and March 2018. Average delivery time rose from about 12 to 16–17 days. This looks like a demand surge running into fixed short-run logistics capacity. By mid-2018 the system had caught up: average delivery time fell to under 8 days in August 2018, while volume stayed high.
+The tallest bar is November 2017 (R$988K, 7,289 orders), the Black Friday month. Delivery performance worsened right after it. The late-delivery rate went from about 4% in October to 12% in November, and peaked at 14–19% in February and March 2018. Average delivery time rose from about 12 to 16–17 days. By mid-2018 the system had caught up and average delivery time fell to under 8 days in August 2018, while volume stayed high.
 
 ### 2. Delivery Time by State: service depends on distance from São Paulo
 
@@ -57,11 +57,4 @@ Demand is highly concentrated. São Paulo (SP) accounts for 42% of orders, and S
 
 ### 3. Freight Cost vs Delivery Time: remote buyers pay more for slower service
 
-Freight equals 16.6% of product value nationally. It ranges from 13.9% in SP to 26–28% in Maranhão and Roraima. Across the 27 states, freight share rises with average delivery time. The fitted line has a slope of about 0.55 percentage points per extra day (R² ≈ 0.58), with delivery time standing in for distance from the seller base in the Southeast. So buyers in peripheral regions face a double penalty: a higher effective price (product plus shipping) and slower, less reliable delivery. In economic terms, transport costs act like a regressive regional tax on e-commerce. They likely hold down demand in poorer northern states and reinforce the market's concentration in the Southeast.
-
-### Caveats
-
-- These are descriptive correlations, not causal estimates. Delivery time stands in for distance, and the state-level regression has only 27 points, unweighted.
-- Freight share also depends on product mix. Regions that buy cheaper or bulkier goods will show a higher share for reasons unrelated to distance.
-- Only delivered orders are included. Canceled or undelivered orders, which may be concentrated in hard-to-reach states, are excluded, so remote-state performance may look better than it is.
-- September–December 2016 and August 2018 are partial or thin months. Figures are not adjusted for inflation.
+Freight equals 16.6% of product value nationally. It ranges from 13.9% in SP to 26–28% in Maranhão and Roraima. Across the 27 states, freight share rises with average delivery time. The fitted line has a slope of about 0.55 percentage points per extra day, with delivery time standing in for distance from the seller base in the Southeast. So buyers in distant regions face a double penalty, a higher effective price (product plus shipping) and slower, less reliable delivery. In economic terms, transport costs act like a regressive regional tax on e-commerce. They likely hold down demand in poorer northern states and reinforce the market's concentration in the Southeast.
